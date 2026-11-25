@@ -10,7 +10,7 @@ export default function WorkSection() {
                 title="Featured Work"
                 subtitle={
                     <>
-                        Five flagship builds — each one proof of a different discipline, from{" "}
+                        Selected projects spanning{" "}
                         <span className="font-serif-accent text-accent">
                             agentic AI to systems design.
                         </span>

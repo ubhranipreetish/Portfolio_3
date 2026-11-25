@@ -88,7 +88,7 @@ export const userData = {
             { label: "Focus", value: "GenAI · ML · Full-Stack" },
         ],
         stats: [
-            { value: "5", suffix: "", label: "flagship systems shipped" },
+            { value: "6", suffix: "", label: "flagship systems shipped" },
             { value: "3", suffix: "M+", label: "records processed & modeled" },
             { value: "0.93", suffix: "", label: "best ROC-AUC / R² achieved" },
             { value: "6", suffix: "-seat", label: "realtime poker, server-authoritative" },
@@ -133,9 +133,29 @@ export const userData = {
     // ─── Flagship work ──────────────────────────────────────────
     work: [
         {
+            id: "meal-memory",
+            screenshot: "/images/projects/meal-memory.png",
+            index: "01",
+            title: "MealMemory",
+            category: "Full-Stack · Multimodal AI",
+            year: "2026",
+            tagline: "A food diary that remembers how you eat at home.",
+            description:
+                "Type “two aloo parathas and a bowl of dahi,” describe lunch aloud in Hindi, English or Hinglish, or upload a photo. MealMemory estimates portions and nutrients for each dish and lets you edit them before logging. You can also enter dishes by hand.",
+            highlights: [
+                "Saved portions, favourites and aliases make familiar meals quick to log. Direct text matches skip Gemini, while pgvector finds similar saved dishes after parsing.",
+                "Each logged dish keeps its own nutrition snapshot, so changing a recipe preserves past totals. The journal groups dishes by meal slot and supports logging yesterday’s dinner after midnight.",
+                "The dashboard tracks five daily nutrient and calorie targets, seven-day calorie and protein trends, meal categories and top protein sources.",
+            ],
+            metrics: ["3 input languages", "5 daily targets", "7-day trends"],
+            stack: ["Next.js App Router", "Server Actions", "React", "TypeScript", "Tailwind CSS", "Supabase Auth & Storage", "PostgreSQL", "pgvector", "Drizzle ORM", "Zod", "Google Gemini", "Vitest", "Vercel"],
+            repo: "https://github.com/ubhranipreetish/Meal_Memory",
+            live: "https://meal-memory.vercel.app/",
+        },
+        {
             id: "counterplay",
             screenshot: "/images/projects/counterplay-key.png",
-            index: "01",
+            index: "02",
             title: "Counterplay",
             category: "ML · Simulation Systems",
             year: "2026",
@@ -151,13 +171,13 @@ export const userData = {
             metrics: ["500 sims / run", "<120ms response", "18 seasons of data"],
             stack: ["Next.js", "React", "FastAPI", "Python", "NumPy", "Pandas"],
             demoNote: "Free-tier backend — first load can take ~30s while it wakes.",
-            repo: "https://github.com/ubhranipreetish/What-If",
-            live: "https://counterplay-what-if-simulator.vercel.app",
+            repo: "https://github.com/ubhranipreetish/CounterPlay",
+            live: "https://counterplay-simulations.vercel.app",
         },
         {
             id: "credit-risk",
             screenshot: "/images/projects/credit-risk-key.png",
-            index: "02",
+            index: "03",
             title: "Credit Risk Analyzer",
             category: "Generative AI · Agentic Systems",
             year: "2026",
@@ -179,7 +199,7 @@ export const userData = {
         {
             id: "all-or-nothing",
             screenshot: "/images/projects/all-or-nothing-key.png",
-            index: "03",
+            index: "04",
             title: "All Or Nothing",
             category: "System Design · Realtime Multiplayer",
             year: "2026",
@@ -200,7 +220,7 @@ export const userData = {
         {
             id: "dinex",
             screenshot: "/images/projects/dinex-key.png",
-            index: "04",
+            index: "05",
             title: "DineX",
             category: "Full-Stack · Multi-Tenant Platform",
             year: "2026",
@@ -221,7 +241,7 @@ export const userData = {
         {
             id: "flight-delay",
             screenshot: "/images/projects/flight-delay-key.png",
-            index: "05",
+            index: "06",
             title: "Flight Delay Analysis",
             category: "Data Engineering · Analytics",
             year: "2026",

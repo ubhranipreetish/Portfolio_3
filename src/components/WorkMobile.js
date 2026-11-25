@@ -21,7 +21,7 @@ function CompactCard({ project }) {
         <article className="overflow-hidden rounded-2xl border border-line-strong bg-card shadow-2xl shadow-black/80">
             <div className="flex items-center justify-between border-b border-line px-5 py-3">
                 <span className="font-mono text-xs text-accent">
-                    {project.index} <span className="text-faint">/ 05</span>
+                    {project.index} <span className="text-faint">/ {String(userData.work.length).padStart(2, "0")}</span>
                 </span>
                 <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted">
                     {project.category}
@@ -56,14 +56,16 @@ function CompactCard({ project }) {
                             Live demo <ArrowUpRight size={14} />
                         </a>
                     )}
-                    <a
-                        href={project.repo}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 text-sm text-muted"
-                    >
-                        <Github size={14} /> Source
-                    </a>
+                    {project.repo && (
+                        <a
+                            href={project.repo}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1.5 text-sm text-muted"
+                        >
+                            <Github size={14} /> Source
+                        </a>
+                    )}
                 </div>
                 {project.demoNote && (
                     <p className="mt-3 font-mono text-[10px] leading-relaxed text-faint">

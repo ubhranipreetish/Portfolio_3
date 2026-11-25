@@ -36,15 +36,17 @@ function Links({ project, className = "" }) {
                     />
                 </a>
             )}
-            <a
-                href={project.repo}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-ink"
-            >
-                <Github size={15} />
-                Source
-            </a>
+            {project.repo && (
+                <a
+                    href={project.repo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-ink"
+                >
+                    <Github size={15} />
+                    Source
+                </a>
+            )}
         </div>
     );
 }
@@ -98,7 +100,7 @@ function DetailBlock({ project, index }) {
             {/* Mobile-only header (left panel hidden) */}
             <div className="relative z-10 lg:hidden">
                 <p className="font-mono text-xs text-accent">
-                    {project.index} <span className="text-faint">/ 05</span>
+                    {project.index} <span className="text-faint">/ {String(userData.work.length).padStart(2, "0")}</span>
                     <span className="mx-3 text-faint">·</span>
                     <span className="text-muted">{project.category}</span>
                 </p>
