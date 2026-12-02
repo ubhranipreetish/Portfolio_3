@@ -2,12 +2,12 @@ export const userData = {
     // ─── Identity ───────────────────────────────────────────────
     name: "Preetish Ubhrani",
     firstName: "Preetish",
-    role: "AI/ML Engineer",
+    role: "AI/ML Developer",
     secondaryRole: "Full-Stack Developer",
-    roles: ["AI/ML Engineer", "Data Analyst", "Full Stack Developer"],
+    roles: ["AI/ML Developer", "Independent AI Researcher"],
     location: "Delhi, India",
     avatar: "/images/avatar_2.png",
-    resume: "/resume.pdf",
+    resume: "/resume.pdf?v=5df09fe7184d",
     email: "ubhranipreetish@gmail.com",
     phone: "+91 9981429495",
 
@@ -17,10 +17,11 @@ export const userData = {
         line2: "end to end.",
     },
     intro:
-        "I turn raw data into models, models into agents, and agents into shipped products.",
+        "I study how AI agents make reliable decisions with incomplete evidence and build full-stack applications that put those ideas to work.",
 
     nav: [
         { name: "Process", href: "#process" },
+        { name: "Research", href: "#research" },
         { name: "Work", href: "#work" },
         { name: "Experience", href: "#experience" },
         { name: "About", href: "#about" },
@@ -76,16 +77,17 @@ export const userData = {
 
     // ─── About ──────────────────────────────────────────────────
     about: {
-        lede: "Most engineers pick a lane. I picked the whole road.",
+        lede: "I study when AI agents can act on the evidence they have.",
         story: [
-            "I work across the full lifecycle of an intelligent system — training the model, validating it statistically, wrapping it in a production API, and building the interface people actually use. My projects aren't notebooks that end at a confusion matrix; they're deployed systems with users, uptime and edge cases.",
-            "That range is deliberate. A LangGraph agent is only useful if its API survives malformed input. A simulation engine is only convincing if the UI makes probability feel tangible. The interesting problems live in the seams between ML, data and software engineering — so that's where I build.",
+            "My research focuses on trustworthy autonomous agents, large language models and efficient inference. In SelectiveAgent, I used controlled experiments to examine when a tool-using agent should act, ask a question or abstain.",
+            "I also build the systems that put machine learning to work, from model evaluation and backend APIs to accessible interfaces. I’m interested in making reliable and efficient AI systems usable in real applications.",
         ],
         facts: [
             { label: "Based in", value: "Delhi, India" },
-            { label: "Education", value: "B.Tech CS & AI" },
-            { label: "Experience", value: "2 internships" },
-            { label: "Focus", value: "GenAI · ML · Full-Stack" },
+            { label: "Education", value: "B.Tech in Computer Science and AI" },
+            { label: "University", value: "Newton School of Technology, Rishihood University" },
+            { label: "Graduation", value: "2028 (expected)" },
+            { label: "CGPA", value: "9.135/10" },
         ],
         stats: [
             { value: "6", suffix: "", label: "flagship systems shipped" },
@@ -101,14 +103,13 @@ export const userData = {
             company: "EnableUser",
             role: "Full Stack Developer Intern",
             period: "Dec 2025 — Feb 2026",
-            location: "Gurugram · Remote",
+
             current: false,
             summary:
-                "Implemented source-level WCAG 2.1 AA accessibility across fintech and trading platforms — fixes in the codebase, not plugin overlays.",
+                "Implemented source-level WCAG 2.1 AA accessibility across trading platforms.",
             points: [
-                "Wrote semantic HTML, ARIA patterns and focus management across React, WordPress, ASP.NET and Java stacks.",
+                "Built accessible components using semantic HTML, ARIA patterns and keyboard focus management.",
                 "Reproduced and fixed defects with NVDA, JAWS, VoiceOver and keyboard-only navigation.",
-                "Built greenfield components meeting WCAG 2.1 AA from the first commit.",
             ],
             stack: ["React", "ARIA APG", "WCAG 2.1 AA", "NVDA / JAWS / VoiceOver", "DevTools a11y tree"],
         },
@@ -370,45 +371,45 @@ export const userData = {
         {
             index: "A",
             short: "Agents",
-            title: "Generative AI & Agents",
+            title: "AI, Machine Learning & Agents",
             wave: "agents",
             trace: "REASONING TRACE",
             description:
-                "Stateful agent workflows with conditional routing and self-reflection loops. RAG pipelines with grounding checks so the model can cite, not invent.",
-            tools: ["LangGraph", "RAG", "FAISS", "Sentence-Transformers", "Llama 3 / Groq", "Prompt Engineering", "Pydantic"],
-            proof: "Credit Risk Analyzer",
+                "I evaluate how language-model agents make decisions and build retrieval workflows that check generated citations against source material.",
+            tools: ["Qwen3-4B", "PyTorch", "TensorFlow", "Keras", "Hugging Face", "LangChain", "LangGraph", "RAG", "OpenCV"],
+            proof: "SelectiveAgent · Credit Risk Analyzer",
         },
         {
             index: "B",
             short: "ML & Data",
-            title: "Machine Learning & Data Science",
+            title: "Statistical Computing",
             wave: "ml",
             trace: "NOISE → SIGNAL",
             description:
                 "From raw CSVs to defensible conclusions — preprocessing pipelines, hypothesis testing, regression modeling, Monte Carlo methods and honest evaluation.",
-            tools: ["Python", "scikit-learn", "NumPy", "Pandas", "SciPy", "Statsmodels", "Tableau", "Matplotlib"],
+            tools: ["Python", "scikit-learn", "NumPy", "Pandas", "SciPy", "Statsmodels", "Tableau", "Matplotlib", "seaborn"],
             proof: "Counterplay · Flight Delay Analysis",
         },
         {
             index: "C",
             short: "Full-Stack",
-            title: "Full-Stack Engineering",
+            title: "Web & Backend Development",
             wave: "stack",
             trace: "CLOCK / DATA BUS",
             description:
                 "Production web apps with real auth, real databases and real deployments. Multi-tenant APIs, role-based access and interfaces that hold up under load.",
-            tools: ["Next.js", "React", "TypeScript", "Node.js", "Express", "FastAPI", "MongoDB", "Tailwind CSS"],
-            proof: "DineX · All Or Nothing",
+            tools: ["JavaScript", "TypeScript", "SQL", "HTML", "CSS", "React", "Next.js", "Node.js", "Express", "FastAPI", "Prisma ORM"],
+            proof: "MealMemory · All Or Nothing",
         },
         {
             index: "D",
             short: "Systems",
-            title: "Systems & Accessibility",
+            title: "Developer Tools & Accessibility",
             wave: "systems",
             trace: "UPTIME PULSE",
             description:
                 "Layered architectures, design patterns, event-driven decoupling and performance budgets — plus WCAG 2.1 AA engineering practiced professionally.",
-            tools: ["System Design", "OOD / SOLID", "State Machines", "WCAG 2.1 AA", "ARIA APG", "Git", "Vercel · Render"],
+            tools: ["System Design", "OOD / SOLID", "State Machines", "WCAG 2.1 AA", "ARIA APG", "Git", "GitHub", "AWS", "Postman", "LaTeX"],
             proof: "All Or Nothing · EnableUser",
         },
     ],

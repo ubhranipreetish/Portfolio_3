@@ -5,7 +5,7 @@ import { ImageResponse } from "next/og";
    "four paths" fan as the single brand mark, mono wordmark chrome.     */
 
 export const alt =
-    "Preetish Ubhrani — AI/ML Engineer & Full-Stack Developer. I build intelligent systems end to end.";
+    "Preetish Ubhrani — AI/ML Developer and Independent AI Researcher.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -28,7 +28,7 @@ const FAINT = "#5b5b54";
 export default async function OGImage() {
     const displayText = "PREETISH UBHRANI I build end to end.";
     const serifText = "intelligent systems";
-    const monoText = "preetish.ubhrani AI/ML ENGINEER · FULL-STACK DEVELOPER PORTFOLIO / 2026 ·";
+    const monoText = "preetish.ubhrani AI/ML DEVELOPER · INDEPENDENT AI RESEARCHER PORTFOLIO / 2026 ·";
 
     // If any font fetch fails, fall back to ImageResponse's built-in font
     // rather than 500ing the share image.
@@ -187,7 +187,7 @@ export default async function OGImage() {
                             display: "flex",
                         }}
                     />
-                    <span>AI/ML ENGINEER · FULL-STACK DEVELOPER</span>
+                    <span>AI/ML DEVELOPER · INDEPENDENT AI RESEARCHER</span>
                 </div>
             </div>
         ),

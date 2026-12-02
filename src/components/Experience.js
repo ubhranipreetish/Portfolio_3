@@ -43,7 +43,7 @@ export default function Experience() {
                                     <p className="mt-3 font-mono text-xs tracking-wider text-muted">
                                         {job.period}
                                     </p>
-                                    <p className="mt-1 font-mono text-xs text-faint">{job.location}</p>
+                                    {job.location && <p className="mt-1 font-mono text-xs text-faint">{job.location}</p>}
                                     {job.current && (
                                         <span className="mt-4 inline-block rounded-full border border-accent/40 bg-accent-dim px-3 py-1 font-mono text-[10px] uppercase tracking-[0.15em] text-accent">
                                             Current

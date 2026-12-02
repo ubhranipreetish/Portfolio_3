@@ -32,9 +32,9 @@ export default function About() {
                             </div>
                             <ul className="divide-y divide-line px-6 py-2">
                                 {about.facts.map((fact) => (
-                                    <li key={fact.label} className="flex items-center justify-between py-3">
+                                    <li key={fact.label} className="grid grid-cols-[auto_1fr] items-baseline gap-4 py-3">
                                         <span className="mono-label">{fact.label}</span>
-                                        <span className="text-sm text-ink">{fact.value}</span>
+                                        <span className="text-right text-sm text-ink">{fact.value}</span>
                                     </li>
                                 ))}
                             </ul>
@@ -45,8 +45,7 @@ export default function About() {
                     <div>
                         <Reveal>
                             <p className="display text-3xl text-ink sm:text-4xl">
-                                {about.lede.split("whole road")[0]}
-                                <span className="font-serif-accent text-accent">whole road.</span>
+                                {about.lede}
                             </p>
                         </Reveal>
                         {about.story.map((para, i) => (
@@ -58,8 +57,7 @@ export default function About() {
                         <Reveal delay={0.3}>
                             <a
                                 href={userData.resume}
-                                target="_blank"
-                                rel="noopener noreferrer"
+                                download="Preetish-Ubhrani-Resume.pdf"
                                 className="group mt-10 inline-flex items-center gap-2.5 rounded-full bg-accent px-7 py-3.5 text-sm font-semibold text-bg transition-transform hover:scale-[1.04]"
                             >
                                 Download Resume

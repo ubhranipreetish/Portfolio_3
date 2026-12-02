@@ -18,26 +18,17 @@ const instrumentSerif = Instrument_Serif({
   style: ["normal", "italic"],
 });
 
+const title = "Preetish Ubhrani — AI/ML Developer & Independent Researcher";
+const description =
+  "Preetish Ubhrani researches reliable autonomous agents and builds full-stack AI applications. Explore SelectiveAgent, MealMemory and Counterplay.";
+
 export const metadata = {
-  title: "Preetish Ubhrani — AI/ML Engineer",
-  description:
-    "AI/ML engineer and full-stack developer building agentic AI systems, simulation engines, statistical models and the production apps that ship them. Based in Delhi, India.",
-  keywords: [
-    "AI Engineer", "ML Engineer", "Generative AI", "LangGraph", "RAG",
-    "Full-Stack Developer", "Next.js", "Python", "Preetish Ubhrani",
-  ],
-  openGraph: {
-    title: "Preetish Ubhrani — AI/ML Engineer",
-    description:
-      "Agentic AI pipelines, Monte Carlo simulation engines, statistical models — and the full-stack products that ship them.",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Preetish Ubhrani — AI/ML Engineer",
-    description:
-      "Agentic AI pipelines, Monte Carlo simulation engines, statistical models — and the full-stack products that ship them.",
-  },
+  metadataBase: new URL("https://preetish-ubhrani-portfolio.vercel.app/"),
+  title,
+  description,
+  keywords: ["Preetish Ubhrani", "SelectiveAgent", "AI reliability", "Autonomous agents", "AI/ML", "Full-stack development"],
+  openGraph: { title, description, type: "website" },
+  twitter: { card: "summary_large_image", title, description },
 };
 
 export default function RootLayout({ children }) {

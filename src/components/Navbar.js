@@ -66,7 +66,7 @@ export default function Navbar() {
                 </a>
 
                 {/* Desktop */}
-                <div className="hidden items-center gap-8 md:flex">
+                <div className="hidden items-center gap-4 md:flex lg:gap-8">
                     {userData.nav.map((item) => {
                         const isActive = active === item.href;
                         return (
