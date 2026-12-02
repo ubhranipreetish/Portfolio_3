@@ -7,7 +7,7 @@ const website = "https://ubhranipreetish.github.io/SelectiveAgent-Research/";
 const links = [
     ["Read Research Report (PDF)", `${website}report/paper/integrated-report.pdf`],
     ["Research Website", website],
-    ["HTML Research Report", `${website}research-report.html`],
+    ["GitHub Repository", "https://github.com/ubhranipreetish/SelectiveAgent-Research"],
 ];
 
 const metrics = [
