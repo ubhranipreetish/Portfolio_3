@@ -1,13 +1,13 @@
-import { ArrowUpRight, ClipboardList, Cpu, RotateCcw, ShieldCheck, FlaskConical, LockKeyhole } from "lucide-react";
+import { ClipboardList, Cpu, FileText, FlaskConical, Github, Globe, LockKeyhole, RotateCcw, ShieldCheck } from "lucide-react";
 import Reveal from "./Reveal";
 import SectionIntro from "./SectionIntro";
 
 const website = "https://ubhranipreetish.github.io/SelectiveAgent-Research/";
 
 const links = [
-    ["Read Research Report (PDF)", `${website}report/paper/integrated-report.pdf`],
-    ["Research Website", website],
-    ["GitHub Repository", "https://github.com/ubhranipreetish/SelectiveAgent-Research"],
+    ["Read Research Report (PDF)", `${website}report/paper/integrated-report.pdf`, FileText],
+    ["Research Website", website, Globe],
+    ["GitHub Repository", "https://github.com/ubhranipreetish/SelectiveAgent-Research", Github],
 ];
 
 const metrics = [
@@ -107,11 +107,12 @@ export default function Research() {
                         This AI-assisted study tests when a tool-using model should act, clarify or abstain when evidence is incomplete or conflicting. Using two synthetic environments, it examines whether failures come from the proposed action or the decision to use it.
                     </p>
                     <ul className="mt-7 flex flex-wrap gap-3">
-                        {links.map(([label, href], index) => (
+                        {links.map(([label, href, Icon], index) => (
                             <li key={href}>
                                 <a href={href} target="_blank" rel="noopener noreferrer"
                                     className={`inline-flex items-center gap-2 rounded-full border px-4 py-2.5 text-base transition-colors ${index === 0 ? "border-accent bg-accent font-semibold text-bg hover:bg-ink" : "border-line-strong text-ink hover:border-accent hover:text-accent"}`}>
-                                    {label} <ArrowUpRight size={15} aria-hidden="true" />
+                                    <Icon size={17} aria-hidden="true" className="shrink-0" />
+                                    {label}
                                 </a>
                             </li>
                         ))}
